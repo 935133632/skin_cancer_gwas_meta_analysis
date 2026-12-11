@@ -1,0 +1,15 @@
+alphagenome api.txt
+*.key
+.env
+__pycache__/
+*.pyc
+resources/
+Skin cancer/
+Basal cell carcinoma/
+Squamous cell carcinoma/
+Melanoma skin cancer/
+harmonized/
+meta/
+downstream/
+annotation/
+logs/
