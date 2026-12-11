@@ -1,8 +1,8 @@
-# Step 2: define genome-wide significant loci.
+# Step 2a: define genome-wide significant loci.
 #   every variant with P < 5e-8 gets a region [POS - 500 kb, POS + 500 kb];
 #   overlapping regions on the same chromosome are merged into one locus;
 #   the lead SNP of a locus is the variant with the smallest P (largest LOG10P).
-# Usage: Rscript 02_loci.R [TAG ...]   (default: every meta/<TAG>.tsv.gz)
+# Usage: Rscript 02a_loci.R [TAG ...]   (default: every meta/<TAG>.tsv.gz)
 suppressPackageStartupMessages({ library(data.table) })
 root <- "."
 flank <- 5e5; thr <- -log10(5e-8)

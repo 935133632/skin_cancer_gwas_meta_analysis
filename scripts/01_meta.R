@@ -55,7 +55,7 @@ tag <- paste0(trait, "_", anc)
 fwrite(out, file.path(root, "meta", paste0(tag, ".tsv.gz")), sep = "\t", compress = "gzip")
 writeLines(labs, file.path(root, "meta", paste0(tag, ".studies.txt")))
 
-# summary: lambda (variants in >=2 inputs if possible). Loci are defined in 02_loci.R
+# summary: lambda (variants in >=2 inputs if possible). Loci are defined in 02a_loci.R
 sub <- if (length(files) > 1) out[N_STUDIES >= 2] else out
 lambda <- median(sub$Z^2) / qchisq(0.5, 1)
 sm <- data.table(analysis = tag, inputs = paste(labs, collapse = ","), n_variants = nrow(out),
