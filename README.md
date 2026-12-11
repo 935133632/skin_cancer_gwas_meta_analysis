@@ -17,7 +17,6 @@ All paths are relative to the repository root, and every script is run from the 
 |---|---|
 | `scripts/` | analysis scripts, numbered in run order; `studies.tsv` lists the input studies, their genome build and sample sizes |
 | `harmonized/` | quality-controlled, GRCh38-harmonized summary statistics of each study (input to the meta-analysis; not included) |
-| `known_loci/` | published skin cancer associations used to define novel loci (`known_published_skin_cancer.tsv`; not included) |
 | `meta/`, `downstream/`, `annotation/` | meta-analysis results, analysis inputs and outputs |
 | `resources/` | external software and reference data (not included; see below) |
 
@@ -26,7 +25,7 @@ All paths are relative to the repository root, and every script is run from the 
 | Step | Scripts | Analysis |
 |---|---|---|
 | 1 | `01_meta.R` | fixed-effect inverse-variance meta-analysis |
-| 2 | `02a_loci.R`, `02b_novelty.R` | genome-wide significant loci; novelty against published skin cancer loci (1000 Genomes LD reference) |
+| 2 | `02_loci.R` | genome-wide significant loci |
 | 3 | `03_ldsc.R` | genetic correlation between subtypes (LD score regression) |
 | 4 | `04a_cojo.sh`, `04b_cojo_gcta_wsl.sh` | conditional analysis (GCTA-COJO) |
 | 5 | `05_susie.R` | fine-mapping (SuSiE-RSS) |
