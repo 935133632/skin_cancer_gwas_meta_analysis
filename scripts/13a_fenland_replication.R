@@ -1,7 +1,7 @@
 # Step 13a: replication of the deCODE protein MR in Fenland (SomaScan v4, Pietzner et al. 2021, n ~10,708, GRCh37).
 #   Same SomaScan v4 platform, so aptamers are matched one-to-one on SeqId.
 #   Pairs tested: deCODE main panel (r2 < 0.01) aptamer x outcome pairs that are Bonferroni-significant or supported by
-#     MR + colocalization (downstream/pqtl_mr/pqtl_evidence.tsv; 88 pairs, 51 aptamers).
+#     MR + colocalization (downstream/pqtl_mr/pqtl_evidence.tsv; 85 pairs, 53 aptamers).
 #   A  same_iv : deCODE instruments; effects on the protein taken from Fenland.
 #   B  own_iv  : instruments re-selected in Fenland with the deCODE rules (cis = gene +-500 kb in GRCh38, P < 5e-8, MAF >= 1%,
 #                SNV with rsID, ambiguous palindromic SNVs removed, plink clumping r2 < 0.01 / 10 Mb on 1000G EUR, F >= 10)

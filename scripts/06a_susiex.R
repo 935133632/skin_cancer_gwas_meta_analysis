@@ -1,5 +1,5 @@
 # Step 6: multi-ancestry fine-mapping with SuSiEx (Yuan et al. 2024).
-#   traits / ancestries: SKIN (EUR, HIS, AFR, ASN), BCC (EUR, HIS), MEL (EUR, HIS); SCC has EUR only (see SuSiE).
+#   traits / ancestries: SKIN (EUR, HIS, AFR, ASN), BCC (EUR, HIS); MEL and SCC have EUR only (see SuSiE).
 #   loci: multi-ancestry loci (meta/loci/<TRAIT>_ALL.loci.tsv); skipped: MHC and loci overlapping a locus that was
 #         excluded from EUR conditional analysis (downstream/cojo/<TRAIT>_EUR/final/excluded_loci.tsv) - same rule
 #         as for COJO/SuSiE.
@@ -16,7 +16,7 @@
 suppressPackageStartupMessages(library(data.table))
 root <- "."; sw <- "resources"
 args <- commandArgs(TRUE); mode <- args[1]; tr <- args[2]
-anc <- list(SKIN = c("EUR", "HIS", "AFR", "ASN"), BCC = c("EUR", "HIS"), MEL = c("EUR", "HIS"))[[tr]]
+anc <- list(SKIN = c("EUR", "HIS", "AFR", "ASN"), BCC = c("EUR", "HIS"))[[tr]]
 panel <- c(EUR = "EUR", HIS = "AMR", AFR = "AFR", ASN = "EAS")
 out <- file.path(root, "downstream/finemap/susiex", tr); dir.create(out, recursive = TRUE, showWarnings = FALSE)
 wsl <- function(p) sub("^([A-Za-z]):", "/mnt/\\L\\1", p, perl = TRUE)

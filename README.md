@@ -1,9 +1,9 @@
 # Skin cancer GWAS meta-analysis
 
 Analysis code for the genome-wide meta-analysis of overall skin cancer, basal cell carcinoma (BCC), cutaneous squamous
-cell carcinoma (cSCC) and melanoma in FinnGen, the Million Veteran Program, UK Biobank, the Michigan Genomics Initiative
-and the UCLA ATLAS biobank, with fine-mapping, gene prioritization, enrichment, plasma protein Mendelian randomization
-and druggability analyses.
+cell carcinoma (cSCC) and melanoma in FinnGen, the Million Veteran Program, UK Biobank, the Michigan Genomics
+Initiative, the UCLA ATLAS biobank and the PLCO Cancer Screening Trial, with sensitivity analyses, fine-mapping, gene
+prioritization, enrichment, plasma protein Mendelian randomization and druggability analyses.
 
 The repository contains the core analysis scripts. Data extraction, quality control and harmonization, input
 preparation, result summaries, annotation, plotting, table formatting and manuscript scripts are not included.
@@ -38,6 +38,7 @@ All paths are relative to the repository root, and every script is run from the 
 | 12 | `12a_pqtl_mr.R`, `12b_pqtl_coloc.R`, `12c_pqtl_coloc_susie.R`, `12d_pqtl_pav.R` | plasma protein cis-MR (deCODE), colocalization and protein-altering variant check |
 | 13 | `13a_fenland_replication.R`, `13b_fenland_relaxed_iv.R` | replication in the Fenland study |
 | 14 | `14a_druggability.py`, `14b_drug_target_edges.py` | druggability and drug-target links |
+| 15 | `15a_leave_one_out.R`, `15b_ldsc_no_mvp.R`, `15c_subtype_heterogeneity.R` | sensitivity analyses: leave-one-cohort-out meta-analysis, genetic correlation without MVP, effect heterogeneity between subtypes |
 
 Each script starts with a header that describes its inputs, method and outputs.
 
@@ -70,6 +71,6 @@ is excluded from the repository.
 ## Data
 
 GWAS summary statistics are available from FinnGen, the GWAS Catalog (MVP, UK Biobank and UCLA ATLAS), IEU OpenGWAS,
-the Neale laboratory and BBJ; MGI and TPMI data are available on application to those studies. Protein QTL summary
+the Neale laboratory, the PLCO Atlas (GWAS Explorer) and BBJ; MGI and TPMI data are available on application to those studies. Protein QTL summary
 statistics are available from deCODE (https://www.decode.com/summarydata/) and the Fenland study (Synapse
 syn51824537).

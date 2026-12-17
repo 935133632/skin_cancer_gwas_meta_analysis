@@ -15,9 +15,9 @@ BCC_EUR_UKB	BCC	EUR	gwascat	hg19	17416	375455	Basal cell carcinoma/EUR/UKB/GCST9
 BCC_HIS_MVP	BCC	HIS	mvp	hg38	768	58733	Basal cell carcinoma/HIS/MVP/GCST90475581.tsv.gz
 MEL_EUR_FinnGen	MEL	EUR	finngen	hg38	6226	372159	Melanoma skin cancer/EUR/FinnGen/summary_stats_finngen_R13_C3_MELANOMA_SKIN_WIDE.gz
 MEL_EUR_MGI	MEL	EUR	saige_mgi	hg38	3061	41945	Melanoma skin cancer/EUR/MGI/X172.11.output.gz
-MEL_EUR_MVP	MEL	EUR	mvp	hg38	45274	389597	Melanoma skin cancer/EUR/MVP/GCST90475577.tsv.gz
+MEL_EUR_MVP	MEL	EUR	mvp	hg38	10468	436283	Melanoma skin cancer/EUR/MVP/GCST90475578.tsv.gz
 MEL_EUR_UKB	MEL	EUR	ieuvcf_linear	hg19	3751	372016	Melanoma skin cancer/EUR/UKB/ieu-b-4969.vcf.gz
-MEL_HIS_MVP	MEL	HIS	mvp	hg38	1032	58328	Melanoma skin cancer/HIS/MVP/GCST90475576.tsv.gz
+MEL_EUR_PLCO	MEL	EUR	prepared	hg38	2629	67500	Melanoma skin cancer/EUR/PLCO/j_mela_cancer.tsv.gz
 SCC_EUR_FinnGen	SCC	EUR	finngen	hg38	5196	372159	Squamous cell carcinoma/EUR/FinnGen/summary_stats_finngen_R13_C3_SQUAMOUS_CELL_CARCINOMA_SKIN_WIDE.gz
 SCC_EUR_MGI	SCC	EUR	saige_mgi	hg38	1649	41945	Squamous cell carcinoma/EUR/MGI/X172.22.output.gz
 SCC_EUR_MVP	SCC	EUR	mvp	hg38	19217	419674	Squamous cell carcinoma/EUR/MVP/GCST90475583.tsv.gz
